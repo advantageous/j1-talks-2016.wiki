@@ -1,7 +1,7 @@
 # High-Speed Reactive Microservices
 
-## Rick Hightower, Senior Software Developer/Architect, Microservices
-## Jason Daniel, Senior Director Solution Architecture at NBCUniversal, Inc., NBC
+* Rick Hightower
+* Jason Daniel
 
 #### Abstract
 This session endeavors to explain high-speed reactive microservice architecture, 
