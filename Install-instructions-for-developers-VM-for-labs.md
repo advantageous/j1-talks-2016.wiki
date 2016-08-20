@@ -60,6 +60,10 @@ sudo apt-get update
 sudo apt-get install -y oracle-java8-installer
 ```
 
+## Install IntelliJ
+```
+wget https://download.jetbrains.com/idea/ideaIC-2016.2.2.tar.gz
+```
 
 ## All
 ```
