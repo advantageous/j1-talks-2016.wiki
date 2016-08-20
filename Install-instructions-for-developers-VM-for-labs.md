@@ -67,6 +67,8 @@ mv ideaIC-2016.2.2.tar.gz ~/Desktop/tools
 tar -C ~/Desktop/tools -zxvf ~/Desktop/tools/ideaIC-2016.2.2.tar.gz 
 mv ~/Desktop/tools/idea-IC-162.1628.40/ ~/Desktop/tools/idea
 rm ~/Desktop/tools/ideaIC-2016.2.2.tar.gz
+ ~/Desktop/tools/idea/bin/idea.sh 
+# Disable plug-ins that we do not use
 ```
 
 
@@ -76,7 +78,7 @@ rm ~/Desktop/tools/ideaIC-2016.2.2.tar.gz
 sudo apt-get update
 sudo apt-get install -y git
 
-# java 8
+# java8
 sudo apt-get install python-software-properties
 sudo add-apt-repository ppa:webupd8team/java
 sudo apt-get update
@@ -88,4 +90,5 @@ mv ideaIC-2016.2.2.tar.gz ~/Desktop/tools
 tar -C ~/Desktop/tools -zxvf ~/Desktop/tools/ideaIC-2016.2.2.tar.gz 
 mv ~/Desktop/tools/idea-IC-162.1628.40/ ~/Desktop/tools/idea
 rm ~/Desktop/tools/ideaIC-2016.2.2.tar.gz
+~/Desktop/tools/idea/bin/idea.sh 
 ```
