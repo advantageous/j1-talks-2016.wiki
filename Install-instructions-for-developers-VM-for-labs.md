@@ -20,3 +20,10 @@ We will use the following images which can be launched via docker
 
 The [Oracle JavaOne lab setup states](https://drive.google.com/file/d/0B5Jn8QdrsHW9Q3Z1cEgxd2gyNUhZYThPRkZhN3hCQnJ3ZEVn/view?usp=sharing) that the laptops for the lab will have 16 GB of memory.
 
+> The HOL owner or staging developer is responsible for delivering a finished VirtualBox image, complete with a PDF of the lab manual on the user desktop.
+
+We must create an VirtualBox image.
+
+To do so we will use [Ubuntu Desktop 16](http://www.ubuntu.com/download/desktop/contribute/?version=16.04.1&architecture=amd64) to setup a development environment. 
+
+
