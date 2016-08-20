@@ -39,7 +39,7 @@ Names
 * Your name: JavaOneReakt
 * Your computer name: java1-reakt
 * Username: dev
-* Password: javaonereakt!
+* Password: j1reakt!
 * Login automatically true
 
 
