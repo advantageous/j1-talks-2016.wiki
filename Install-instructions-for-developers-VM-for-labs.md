@@ -32,7 +32,7 @@ To do so we will use [Ubuntu Desktop 16](http://www.ubuntu.com/download/desktop/
 Open VirtualBox and create a new image based on the Ubuntu desktop iso.
 
 * 9 GB of RAM
-* 16 GB of disk space dynamically expandable. 
+* 46 GB of disk space dynamically expandable. 
 * 8 CPUs
 
 Names
@@ -104,3 +104,12 @@ sudo usermod -aG docker $USER
 docker run hello-world
 
 ```
+
+## Notes on resizing VirtualBox disk
+
+```
+$ pwd
+~/VirtualBox VMs/JavaOneReakt
+$ VBoxManage modifyhd JavaOneReakt.vdi --resize 46080
+```
+
