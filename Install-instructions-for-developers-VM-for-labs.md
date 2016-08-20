@@ -44,3 +44,32 @@ Names
 
 
 
+## Install git
+
+```
+sudo apt-get update
+sudo apt-get install -y git
+```
+
+
+## Install Java 8
+```
+sudo apt-get install python-software-properties
+sudo add-apt-repository ppa:webupd8team/java
+sudo apt-get update
+sudo apt-get install -y oracle-java8-installer
+```
+
+
+## All
+```
+# git
+sudo apt-get update
+sudo apt-get install -y git
+
+# Java 8
+sudo apt-get install python-software-properties
+sudo add-apt-repository ppa:webupd8team/java
+sudo apt-get update
+sudo apt-get install -y oracle-java8-installer
+```
