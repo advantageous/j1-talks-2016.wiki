@@ -35,4 +35,12 @@ Open VirtualBox and create a new image based on the Ubuntu desktop iso.
 * 16 GB of disk space dynamically expandable. 
 * 8 CPUs
 
+Names
+* Your name: JavaOneReakt
+* Your computer name: java1-reakt
+* Username: dev
+* Password: javaonereakt!
+* Login automatically true
+
+
 
