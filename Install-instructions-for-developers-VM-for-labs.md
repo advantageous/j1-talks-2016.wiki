@@ -112,4 +112,4 @@ $ pwd
 ~/VirtualBox VMs/JavaOneReakt
 $ VBoxManage modifyhd JavaOneReakt.vdi --resize 46080
 ```
-
+I was not able to repartition with gpartition so I recreated the VM box with LVM partition manager which does allow resizing. 
