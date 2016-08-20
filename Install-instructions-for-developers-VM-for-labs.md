@@ -27,3 +27,12 @@ We must create an VirtualBox image.
 To do so we will use [Ubuntu Desktop 16](http://www.ubuntu.com/download/desktop/contribute/?version=16.04.1&architecture=amd64) to setup a development environment. 
 
 
+## Virtual Box
+
+Open VirtualBox and create a new image based on the Ubuntu desktop iso.
+
+* 9 GB of RAM
+* 8 GB of disk space dynamically expandable. 
+* 8 CPUs
+
+
