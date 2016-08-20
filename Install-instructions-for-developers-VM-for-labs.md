@@ -71,6 +71,12 @@ rm ~/Desktop/tools/ideaIC-2016.2.2.tar.gz
 # Disable plug-ins that we do not use
 ```
 
+## Install Gradle
+```
+curl -s https://get.sdkman.io | bash
+source /home/dev/.sdkman/bin/sdkman-init.sh 
+sdk install gradle 2.4
+```
 
 ## All
 ```
@@ -91,4 +97,10 @@ tar -C ~/Desktop/tools -zxvf ~/Desktop/tools/ideaIC-2016.2.2.tar.gz
 mv ~/Desktop/tools/idea-IC-162.1628.40/ ~/Desktop/tools/idea
 rm ~/Desktop/tools/ideaIC-2016.2.2.tar.gz
 ~/Desktop/tools/idea/bin/idea.sh 
+
+# gradle
+curl -s https://get.sdkman.io | bash
+source /home/dev/.sdkman/bin/sdkman-init.sh 
+sdk install gradle 2.4
+
 ```
