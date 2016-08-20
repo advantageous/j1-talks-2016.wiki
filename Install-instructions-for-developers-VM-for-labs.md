@@ -63,7 +63,11 @@ sudo apt-get install -y oracle-java8-installer
 ## Install IntelliJ
 ```
 wget https://download.jetbrains.com/idea/ideaIC-2016.2.2.tar.gz
+mv ideaIC-2016.2.2.tar.gz ~/Desktop/tools
+tar -C ~/Desktop/tools -zxvf ~/Desktop/tools/ideaIC-2016.2.2.tar.gz 
+mv ~/Desktop/tools/idea-IC-162.1628.40/ ~/Desktop/tools/idea
 ```
+
 
 ## All
 ```
@@ -76,4 +80,11 @@ sudo apt-get install python-software-properties
 sudo add-apt-repository ppa:webupd8team/java
 sudo apt-get update
 sudo apt-get install -y oracle-java8-installer
+
+#Idea
+
+wget https://download.jetbrains.com/idea/ideaIC-2016.2.2.tar.gz
+mv ideaIC-2016.2.2.tar.gz ~/Desktop/tools
+tar -C ~/Desktop/tools -zxvf ~/Desktop/tools/ideaIC-2016.2.2.tar.gz 
+mv ~/Desktop/tools/idea-IC-162.1628.40/ ~/Desktop/tools/idea
 ```
