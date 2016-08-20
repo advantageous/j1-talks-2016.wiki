@@ -31,9 +31,9 @@ To do so we will use [Ubuntu Desktop 16](http://www.ubuntu.com/download/desktop/
 
 Open VirtualBox and create a new image based on the Ubuntu desktop iso.
 
-* 9 GB of RAM
-* 46 GB of disk space dynamically expandable. 
-* 8 CPUs
+* 12 GB of RAM
+* 45 GB of disk space dynamically expandable. 
+* 4 CPUs
 
 Names
 * Your name: JavaOneReakt
