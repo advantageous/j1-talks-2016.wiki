@@ -5,9 +5,10 @@ Welcome to the JavaOne Talks 2016 for Reakt et al
 * Session Type: Conference Session
 * Session ID: CON5797
 * Speakers: Jason Daniel and Rick Hightower
-
 * Room: Parc 55—Cyril Magnin I
 * Date and Time: 09/19/16, 12:30:00 PM - 01:30:00 PM 
+
+
 
 
 * Conference: JavaOne
