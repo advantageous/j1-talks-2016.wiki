@@ -1,11 +1,17 @@
 Welcome to the JavaOne Talks 2016 for Reakt et al
 
 Conference: JavaOne
+
 Session Type: Conference Session
+
 Session ID: CON5797
+
 Speakers: Jason Daniel and Rick Hightower
+
 Session Title: [*High-Speed Reactive Microservices*](https://github.com/advantageous/j1-talks-2016/wiki/JavaOne-High-Speed-Reactive-Microservices-2016)  
+
      Room: Parc 55—Cyril Magnin I
+
      Date and Time: 09/19/16, 12:30:00 PM - 01:30:00 PM 
 
 
