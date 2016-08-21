@@ -1,6 +1,6 @@
 Welcome to the JavaOne Talks 2016 for Reakt et al
 
-* Session Title: [*High-Speed Reactive Microservices*](https://github.com/advantageous/j1-talks-2016/wiki/JavaOne-High-Speed-Reactive-Microservices-2016)  
+#### [High-Speed Reactive Microservices](https://github.com/advantageous/j1-talks-2016/wiki/JavaOne-High-Speed-Reactive-Microservices-2016)  
 * Conference: JavaOne
 * Session Type: Conference Session
 * Session ID: CON5797
@@ -10,12 +10,12 @@ Welcome to the JavaOne Talks 2016 for Reakt et al
 
 
 
-
+#### Reactive Java: Promises and Streams with Reakt
 * Conference: JavaOne
 * Session Type: Conference Session
 * Session ID: CON5842
 * Speakers: Geoff Chandler and Rick Hightower
-* Session Title: Reactive Java: Promises and Streams with Reakt  
+  
 * Room: Hilton—Continental Ballroom 5
 * Date and Time: 09/19/16, 04:00:00 PM - 05:00:00 PM 
 
