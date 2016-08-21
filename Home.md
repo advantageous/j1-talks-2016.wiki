@@ -1,27 +1,24 @@
 Welcome to the JavaOne Talks 2016 for Reakt et al
 
 #### [High-Speed Reactive Microservices](https://github.com/advantageous/j1-talks-2016/wiki/JavaOne-High-Speed-Reactive-Microservices-2016)  
-* Conference: JavaOne
+* Conference: [JavaOne](https://www.oracle.com/javaone/index.html)
 * Session Type: Conference Session
 * Session ID: CON5797
 * Speakers: Jason Daniel and Rick Hightower
 * Room: Parc 55—Cyril Magnin I
 * Date and Time: 09/19/16, 12:30:00 PM - 01:30:00 PM 
 
-
-
 #### [Reactive Java: Promises and Streams with Reakt](https://github.com/advantageous/j1-talks-2016/wiki/JavaOne-Reakt-2016)
-* Conference: JavaOne
+* Conference: [JavaOne](https://www.oracle.com/javaone/index.html)
 * Session Type: Conference Session
 * Session ID: CON5842
 * Speakers: Geoff Chandler and Rick Hightower
 * Room: Hilton—Continental Ballroom 5
 * Date and Time: 09/19/16, 04:00:00 PM - 05:00:00 PM 
 
-* Conference: JavaOne
-* Session Type: HOL (Hands-on Lab) Session
+#### [Reactive Java: Promises and Streams with Reakt in Practice](https://github.com/advantageous/j1-talks-2016/wiki/JavaOne-Reactive-Java:-Promises-and-Streams-with-Reakt-in-Practice-2016-LAB)
+* Conference: [JavaOne](https://www.oracle.com/javaone/index.html)* Session Type: HOL (Hands-on Lab) Session
 * Session ID: HOL5852
-* Speakers: Geoff Chandler, Jason Daniel, and Rick Hightower
-* Session Title: Reactive Java: Promises and Streams with Reakt in Practice  
+* Speakers: *Geoff Chandler*, *Jason Daniel*, and *Rick Hightower*  
 * Room: Hilton—Franciscan Room C/D
 * Date and Time: 09/20/16, 04:00:00 PM - 06:00:00 PM 
