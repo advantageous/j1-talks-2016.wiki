@@ -9,7 +9,7 @@ Welcome to the JavaOne Talks 2016 for Reakt et al
 * Date and Time: 09/19/16, 12:30:00 PM - 01:30:00 PM 
 
 #### [Reactive Java: Promises and Streams with Reakt](https://github.com/advantageous/j1-talks-2016/wiki/JavaOne-Reakt-2016)
-* Conference: [JavaOne](https://www.oracle.com/javaone/index.html)
+* Conference: [JavaOne](https://www.oracle.com/javaone/index.html) 
 * Session Type: Conference Session
 * Session ID: CON5842
 * Speakers: Geoff Chandler and Rick Hightower
