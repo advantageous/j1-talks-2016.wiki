@@ -36,10 +36,10 @@ Open VirtualBox and create a new image based on the Ubuntu desktop iso.
 * 4 CPUs
 
 Names
-* Your name: JavaOneReakt
-* Your computer name: java1-reakt
-* Username: dev
-* Password: j1reakt!
+* Box name: JavaOneReakt
+* Computer name: java1-reakt
+* Username: *dev*
+* Password: *j1reakt!*
 * Login automatically true
 
 
