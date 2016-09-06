@@ -208,7 +208,7 @@ public class RecommendationService {
     private void handleListOfUserFromStream(StreamResult<List<User>> userListResult) {
         userListResult.get().stream().forEach(user -> {
             users.put(user.getId(), user);
-            expectedNullable(outstandingCallMap.get(user.getId()))
+            expectedNullable(outstandingCalls.get(user.getId()))
                     .ifPresent(recommendationPromises ->
                             recommendationPromises.forEach(recommendationPromise ->
                                     pickEngine(user.getId()).recommend(user)
@@ -227,7 +227,7 @@ public class RecommendationService {
     private Expected<User> getUser(final String userId) { return expectedNullable(users.get(userId); }
 ...
     private void addOutstandingCall(String userId, Promise<List<Recommendation>> returnPromise) {
-        Expected.ofNullable(outstandingCallMap.get(userId))
+        expectedNullable(outstandingCallMap.get(userId))
                 .ifPresent(promises -> promises.add(returnPromise))
                 .ifAbsent(() -> {
                     final List<Promise<List<Recommendation>>> list = new ArrayList<>();
