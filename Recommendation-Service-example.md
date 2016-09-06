@@ -125,3 +125,110 @@ public class RecommendationService {
 }
 
 ```
+
+
+```java
+@Service
+public class RecommendationService {
+
+    private final Map<String, User> users = new ConcurrentHashMap<>();
+    private final Map<String, List<Promise<List<Recommendation>>>> outstandingCallMap = ...;
+    private final List<RecommendationService> engines = ...;
+    private final List<String> userIds = ...;
+
+    private final UserStoreService userStoreService = new UserStoreService();
+    private final Reactor reactor = Reactor.reactor();
+
+    @Init
+    private void init() {
+
+        initUserStream();
+
+        reactor.addRepeatingTask(Duration.ofMillis(50), () -> {
+            if (userIds.size() > 0) {
+                userStoreService.loadUsers(Collections.unmodifiableList(userIds));
+                userIds.clear();
+            }
+        });
+
+    }
+
+    private void loadUserFromStoreService(final String userId) {
+        userIds.add(userId);
+        if (userIds.size() > 100) {
+            userStoreService.loadUsers(Collections.unmodifiableList(userIds));
+            userIds.clear();
+        }
+    }
+
+    private void initUserStream() {
+
+        userStoreService.userStream(userList -> {
+            if (userList.complete()) {
+                initUserStream();
+            } else if (userList.failure()) {
+                //Log & Recover
+            } else if (userList.success()) {
+                reactor.deferRun(() -> {
+                    handleListOfUserFromStream(userList);
+                });
+            }
+        });
+
+    }
+
+    private void handleListOfUserFromStream(StreamResult<List<User>> userList) {
+        userList.get().stream().forEach(user -> {
+            expectedNullable(outstandingCallMap.get(user.getId()))
+                    .ifPresent(recommendationPromises ->
+                            recommendationPromises.forEach(recommendationPromise ->
+                                    pickEngine(user.getId()).recommend(user)
+                                            .thenSafe(recommendationPromise::resolve)
+                                            .catchError(recommendationPromise::reject)
+                                            .invoke()
+                            )
+                    )
+                    .ifAbsent(() -> {
+                        //Log not found when expected
+                    });
+        });
+    }
+
+
+    private Expected<User> getUser(final String userId) {
+        return Expected.of(new User(userId));
+    }
+
+    private RecommendationEngine pickEngine(final String userId) {
+        return new RecommendationEngine();
+    }
+
+    @ServiceCall
+    public Promise<List<Recommendation>> recommend(final String userId) {
+        return invokablePromise(returnPromise ->
+                getUser(userId)
+                        .ifPresent(user ->
+                                pickEngine(userId).recommend(user)
+                                        .thenSafe(returnPromise::resolve)
+                                        .catchError(returnPromise::reject)
+                                        .invoke())
+                        .ifAbsent(() -> {
+                            loadUserFromStoreService(userId);
+                            addOutstandingCall(userId, returnPromise);
+                        })
+        );
+    }
+
+    private void addOutstandingCall(String userId, Promise<List<Recommendation>> returnPromise) {
+        Expected.ofNullable(outstandingCallMap.get(userId))
+                .ifPresent(promises -> promises.add(returnPromise))
+                .ifAbsent(() -> {
+                    final List<Promise<List<Recommendation>>> list = new ArrayList<>();
+                    list.add(returnPromise);
+                    outstandingCallMap.put(userId, list);
+                });
+    }
+
+}
+
+```
