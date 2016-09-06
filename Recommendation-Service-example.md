@@ -132,8 +132,8 @@ public class RecommendationService {
 public class RecommendationService {
 
     ...
-    private final UserStoreService userStoreService = new UserStoreService();
-    private final Reactor reactor = Reactor.reactor();
+    private final UserStoreService userStoreService = ...;
+    private final Reactor reactor = ...;
 
     @ServiceCall
     public Promise<List<Recommendation>> recommend(final String userId) {
