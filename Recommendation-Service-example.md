@@ -131,11 +131,7 @@ public class RecommendationService {
 @Service
 public class RecommendationService {
 
-    private final Map<String, User> users = new ConcurrentHashMap<>();
-    private final Map<String, List<Promise<List<Recommendation>>>> outstandingCallMap = ...;
-    private final List<RecommendationService> engines = ...;
-    private final List<String> userIds = ...;
-
+    ...
     private final UserStoreService userStoreService = new UserStoreService();
     private final Reactor reactor = Reactor.reactor();
 
@@ -153,16 +149,6 @@ public class RecommendationService {
                             addOutstandingCall(userId, returnPromise);
                         })
         );
-    }
-
-    private void addOutstandingCall(String userId, Promise<List<Recommendation>> returnPromise) {
-        Expected.ofNullable(outstandingCallMap.get(userId))
-                .ifPresent(promises -> promises.add(returnPromise))
-                .ifAbsent(() -> {
-                    final List<Promise<List<Recommendation>>> list = new ArrayList<>();
-                    list.add(returnPromise);
-                    outstandingCallMap.put(userId, list);
-                });
     }
 
 }
